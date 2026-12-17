@@ -67,6 +67,7 @@ Other such directories can be found online, such as:
 | [PubMed](https://claude.com/resources/tutorials/using-the-pubmed-connector-in-claude) | PubMed articles and clinical studies | U.S. National Library of Medicine | Free | 
 | [Northwestern University Libraries Digital Collections](https://github.com/nulib/dc-api-v2/tree/deploy/staging/mcp) | Northwestern University Libraries Digital Collections | Northwestern University Libraries | Free |
 | [Machine Library](https://github.com/SpaceFrontiers/mcp) | Documents: papers, books, patents, standards, Wikipedia, and YouTube transcripts; social: Reddit, Telegram, and Discord | Space Frontiers Company | Paid usage; OAuth or API key |
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | Evidence-based medical guides, ICD-10 & WHO ATC drug hubs, 2-level medical knowledge graph, and clinical calculator methodology & evaluation (Remote MCP: https://healthvietnam.com/mcp) | Health Vietnam (CC BY 4.0) | Free (zero-auth Streamable HTTP) |
 
 ### How to Evaluate Servers
 
